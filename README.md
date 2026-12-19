@@ -34,9 +34,9 @@ The given simulation was completed.
 
 IMAGE:
 
-<img width="1917" height="1078" alt="ssb" src="https://github.com/user-attachments/assets/c3ce218d-6467-44fb-8935-21745fdeafb4" />
+<img width="1600" height="887" alt="WhatsApp Image 2026-12-19 at 3 31 04 PM" src="https://github.com/user-attachments/assets/2a53bf7d-94d1-499b-bffe-80aece17511d" />
 
 
 FILE:
 
-https://drive.google.com/file/d/1evd4ec5U6bMuNF5WK8EP13qmNzKjNMys/view?usp=drive_link
+https://drive.google.com/file/d/1lRHuJvdMBPSLRHIDiH8oEAujngLE04c7/view?usp=drivesdk
